@@ -91,7 +91,7 @@ jobs:
 
       # Download cached remote files (artifacts) from GitHub
       - name: Download remote data from GitHub
-        uses: dawidd6/action-download-artifact@v2.6.3
+        uses: dawidd6/action-download-artifact@v6
         with:
           workflow: cache_data.yaml
           name: gmt-cache
